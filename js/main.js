@@ -104,7 +104,7 @@ const VARIANTS = [
       img.className = 'jacket';
       img.src = v.img;
       img.alt = v.name;
-      img.loading = i === 0 ? 'eager' : 'lazy';
+      img.loading = 'eager';
       img.decoding = 'async';
       inner.appendChild(img);
       orb.appendChild(inner);
